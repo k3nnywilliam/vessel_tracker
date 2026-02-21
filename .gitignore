@@ -26,6 +26,9 @@ dist/
 coverage/
 logs/
 
+
+
+
 apps/backend/keys/
 .venv/
 .ruff_cache/

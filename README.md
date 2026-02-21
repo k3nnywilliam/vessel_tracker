@@ -1,5 +1,15 @@
 # Vessel Tracker
 
+<p align="center">
+  <img src="splash_vessel.png" alt="Vessel Tracker Splash" width="900"/>
+</p>
+
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Frontend](https://img.shields.io/badge/frontend-React%20%2B%20Vite-61DAFB?logo=react&logoColor=white)
+![Backend](https://img.shields.io/badge/backend-FastAPI-009688?logo=fastapi&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
+
 ## Introduction
 
 Global maritime traffic is one of the most complex and dynamic systems operating in real time. Every second, thousands of commercial vessels transmit AIS (Automatic Identification System) signals containing their identity, position, speed, heading, and navigational status. Turning that raw stream into meaningful, visual, and actionable insight requires more than simply plotting dots on a map.
