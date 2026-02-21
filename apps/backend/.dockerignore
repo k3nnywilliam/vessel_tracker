@@ -1,0 +1,16 @@
+# Ignore environment secrets
+keys/
+*.env
+
+# Python noise
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Git
+.git
+.gitignore
+
+# Misc
+node_modules
