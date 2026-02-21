@@ -1,0 +1,30 @@
+version: "3.9"
+
+services:
+  backend:
+    container_name: vessel-backend
+    build:
+      context: ./apps/backend
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    networks:
+      - vessel-network
+
+  frontend:
+    container_name: vessel-frontend
+    build:
+      context: ./apps/frontend
+      args:
+        VITE_WS_URL: ws://backend:8000/ws
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+    networks:
+      - vessel-network
+
+networks:
+  vessel-network:
+    driver: bridge
